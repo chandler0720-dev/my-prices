@@ -1,0 +1,32 @@
+name: update-ohlc
+
+# 일봉(캔들) 데이터 갱신 — 평일 KST 17:20 (시세·히스토리 갱신 뒤), 수동 실행 가능
+on:
+  schedule:
+    - cron: "20 8 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ohlc:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 패키지 설치
+        run: pip install yfinance pykrx pandas
+      - name: 일봉 수집
+        run: python fetch_ohlc.py
+      - name: 저장(커밋)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ohlc
+          if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
+          git commit -m "일봉 갱신 $(TZ=Asia/Seoul date +'%Y-%m-%d %H:%M')"
+          git pull --rebase origin main
+          git push
