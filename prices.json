@@ -1,180 +1,180 @@
 {
- "asof": "2026-12-09",
- "asof_time": "2026-12-09 04:39",
+ "asof": "2026-12-10",
+ "asof_time": "2026-12-10 07:39",
  "tz": "Asia/Seoul",
  "prices": [
   {
    "ticker": "BRKB",
    "mkt": "US",
-   "price": 576.56,
+   "price": 571.49,
    "ccy": "USD"
   },
   {
    "ticker": "DRAM",
    "mkt": "US",
-   "price": 39.79,
+   "price": 42.08,
    "ccy": "USD"
   },
   {
    "ticker": "EETH",
    "mkt": "US",
-   "price": 17.16,
+   "price": 17.94,
    "ccy": "USD"
   },
   {
    "ticker": "EMR",
    "mkt": "US",
-   "price": 160.28,
+   "price": 161.46,
    "ccy": "USD"
   },
   {
    "ticker": "ETN",
    "mkt": "US",
-   "price": 327.6,
+   "price": 336.56,
    "ccy": "USD"
   },
   {
    "ticker": "GEV",
    "mkt": "US",
-   "price": 730.24,
+   "price": 741.49,
    "ccy": "USD"
   },
   {
    "ticker": "GOOGL",
    "mkt": "US",
-   "price": 286.39,
+   "price": 282.54,
    "ccy": "USD"
   },
   {
    "ticker": "HII",
    "mkt": "US",
-   "price": 307.8,
+   "price": 307.98,
    "ccy": "USD"
   },
   {
    "ticker": "IONQ",
    "mkt": "US",
-   "price": 31.28,
+   "price": 32.17,
    "ccy": "USD"
   },
   {
    "ticker": "JEPQ",
    "mkt": "US",
-   "price": 53.35,
+   "price": 53.7,
    "ccy": "USD"
   },
   {
    "ticker": "LEU",
    "mkt": "US",
-   "price": 76.5,
+   "price": 80.04,
    "ccy": "USD"
   },
   {
    "ticker": "MRVL",
    "mkt": "US",
-   "price": 147.13,
+   "price": 153.88,
    "ccy": "USD"
   },
   {
    "ticker": "NOC",
    "mkt": "US",
-   "price": 575.05,
+   "price": 572.13,
    "ccy": "USD"
   },
   {
    "ticker": "NVDA",
    "mkt": "US",
-   "price": 130.61,
+   "price": 132.82,
    "ccy": "USD"
   },
   {
    "ticker": "QBTS",
    "mkt": "US",
-   "price": 9.74,
+   "price": 9.97,
    "ccy": "USD"
   },
   {
    "ticker": "QQQ",
    "mkt": "US",
-   "price": 649.03,
+   "price": 653.69,
    "ccy": "USD"
   },
   {
    "ticker": "QTUM",
    "mkt": "US",
-   "price": 125.79,
+   "price": 127.78,
    "ccy": "USD"
   },
   {
    "ticker": "SCHD",
    "mkt": "US",
-   "price": 35.62,
+   "price": 35.18,
    "ccy": "USD"
   },
   {
    "ticker": "SNDK",
    "mkt": "US",
-   "price": 90.06,
+   "price": 93.42,
    "ccy": "USD"
   },
   {
    "ticker": "SPYM",
    "mkt": "US",
-   "price": 85.23,
+   "price": 85.29,
    "ccy": "USD"
   },
   {
    "ticker": "TSM",
    "mkt": "US",
-   "price": 339.01,
+   "price": 341.43,
    "ccy": "USD"
   },
   {
    "ticker": "XOVR",
    "mkt": "US",
-   "price": 19.76,
+   "price": 19.96,
    "ccy": "USD"
   },
   {
    "ticker": "TQQQ",
    "mkt": "US",
-   "price": 48.04,
+   "price": 49.12,
    "ccy": "USD"
   },
   {
    "ticker": "KO",
    "mkt": "US",
-   "price": 96.57,
+   "price": 96.08,
    "ccy": "USD"
   },
   {
    "ticker": "MU",
    "mkt": "US",
-   "price": 668.0,
+   "price": 739.08,
    "ccy": "USD"
   },
   {
    "ticker": "SKHY",
    "mkt": "US",
-   "price": 128.65,
+   "price": 133.79,
    "ccy": "USD"
   },
   {
    "ticker": "005930",
    "mkt": "KR",
-   "price": 186200,
+   "price": 182400,
    "ccy": "KRW"
   },
   {
    "ticker": "009150",
    "mkt": "KR",
-   "price": 964000,
+   "price": 945000,
    "ccy": "KRW"
   },
   {
    "ticker": "012330",
    "mkt": "KR",
-   "price": 345000,
+   "price": 378000,
    "ccy": "KRW"
   },
   {
@@ -186,37 +186,37 @@
   {
    "ticker": "016360",
    "mkt": "KR",
-   "price": 81200,
+   "price": 80600,
    "ccy": "KRW"
   },
   {
    "ticker": "017670",
    "mkt": "KR",
-   "price": 72300,
+   "price": 71200,
    "ccy": "KRW"
   },
   {
    "ticker": "032830",
    "mkt": "KR",
-   "price": 274500,
+   "price": 278500,
    "ccy": "KRW"
   },
   {
    "ticker": "069500",
    "mkt": "KR",
-   "price": 83250,
+   "price": 82025,
    "ccy": "KRW"
   },
   {
    "ticker": "379800",
    "mkt": "KR",
-   "price": 21520,
+   "price": 21395,
    "ccy": "KRW"
   },
   {
    "ticker": "379810",
    "mkt": "KR",
-   "price": 23275,
+   "price": 23020,
    "ccy": "KRW"
   }
  ],
@@ -6391,7 +6391,11 @@
   },
   {
    "date": "2026-12-08",
-   "rate": 1318.68
+   "rate": 1311.71
+  },
+  {
+   "date": "2026-12-09",
+   "rate": 1317.62
   }
  ],
  "failures": []
