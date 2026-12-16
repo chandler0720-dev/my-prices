@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-15",
- "asof_time": "2026-12-15 12:55",
+ "asof": "2026-12-16",
+ "asof_time": "2026-12-16 12:02",
  "tz": "Asia/Seoul",
  "prices": [
   {
@@ -162,61 +162,61 @@
   {
    "ticker": "005930",
    "mkt": "KR",
-   "price": 170900,
+   "price": 172300,
    "ccy": "KRW"
   },
   {
    "ticker": "009150",
    "mkt": "KR",
-   "price": 888000,
+   "price": 947000,
    "ccy": "KRW"
   },
   {
    "ticker": "012330",
    "mkt": "KR",
-   "price": 388500,
+   "price": 385500,
    "ccy": "KRW"
   },
   {
    "ticker": "012450",
    "mkt": "KR",
-   "price": 663000,
+   "price": 656000,
    "ccy": "KRW"
   },
   {
    "ticker": "016360",
    "mkt": "KR",
-   "price": 75600,
+   "price": 75100,
    "ccy": "KRW"
   },
   {
    "ticker": "017670",
    "mkt": "KR",
-   "price": 71600,
+   "price": 71800,
    "ccy": "KRW"
   },
   {
    "ticker": "032830",
    "mkt": "KR",
-   "price": 238500,
+   "price": 245000,
    "ccy": "KRW"
   },
   {
    "ticker": "069500",
    "mkt": "KR",
-   "price": 76710,
+   "price": 78015,
    "ccy": "KRW"
   },
   {
    "ticker": "379800",
    "mkt": "KR",
-   "price": 21155,
+   "price": 21060,
    "ccy": "KRW"
   },
   {
    "ticker": "379810",
    "mkt": "KR",
-   "price": 23075,
+   "price": 23150,
    "ccy": "KRW"
   }
  ],
@@ -6411,7 +6411,11 @@
   },
   {
    "date": "2026-12-15",
-   "rate": 1336.58
+   "rate": 1323.24
+  },
+  {
+   "date": "2026-12-16",
+   "rate": 1352.28
   }
  ],
  "failures": []
