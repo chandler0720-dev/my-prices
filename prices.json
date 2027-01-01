@@ -1,162 +1,162 @@
 {
- "asof": "2027-01-01",
- "asof_time": "2027-01-01 00:34",
+ "asof": "2027-01-02",
+ "asof_time": "2027-01-02 00:57",
  "tz": "Asia/Seoul",
  "prices": [
   {
    "ticker": "BRKB",
    "mkt": "US",
-   "price": 586.93,
+   "price": 587.01,
    "ccy": "USD"
   },
   {
    "ticker": "DRAM",
    "mkt": "US",
-   "price": 37.61,
+   "price": 37.32,
    "ccy": "USD"
   },
   {
    "ticker": "EETH",
    "mkt": "US",
-   "price": 19.42,
+   "price": 18.86,
    "ccy": "USD"
   },
   {
    "ticker": "EMR",
    "mkt": "US",
-   "price": 160.95,
+   "price": 159.45,
    "ccy": "USD"
   },
   {
    "ticker": "ETN",
    "mkt": "US",
-   "price": 326.2,
+   "price": 324.49,
    "ccy": "USD"
   },
   {
    "ticker": "GEV",
    "mkt": "US",
-   "price": 793.68,
+   "price": 796.68,
    "ccy": "USD"
   },
   {
    "ticker": "GOOGL",
    "mkt": "US",
-   "price": 280.04,
+   "price": 281.25,
    "ccy": "USD"
   },
   {
    "ticker": "HII",
    "mkt": "US",
-   "price": 319.93,
+   "price": 319.66,
    "ccy": "USD"
   },
   {
    "ticker": "IONQ",
    "mkt": "US",
-   "price": 32.79,
+   "price": 32.49,
    "ccy": "USD"
   },
   {
    "ticker": "JEPQ",
    "mkt": "US",
-   "price": 54.01,
+   "price": 54.04,
    "ccy": "USD"
   },
   {
    "ticker": "LEU",
    "mkt": "US",
-   "price": 75.23,
+   "price": 75.8,
    "ccy": "USD"
   },
   {
    "ticker": "MRVL",
    "mkt": "US",
-   "price": 155.55,
+   "price": 155.54,
    "ccy": "USD"
   },
   {
    "ticker": "NOC",
    "mkt": "US",
-   "price": 583.59,
+   "price": 586.22,
    "ccy": "USD"
   },
   {
    "ticker": "NVDA",
    "mkt": "US",
-   "price": 135.38,
+   "price": 134.85,
    "ccy": "USD"
   },
   {
    "ticker": "QBTS",
    "mkt": "US",
-   "price": 8.44,
+   "price": 8.45,
    "ccy": "USD"
   },
   {
    "ticker": "QQQ",
    "mkt": "US",
-   "price": 663.05,
+   "price": 662.52,
    "ccy": "USD"
   },
   {
    "ticker": "QTUM",
    "mkt": "US",
-   "price": 124.76,
+   "price": 124.41,
    "ccy": "USD"
   },
   {
    "ticker": "SCHD",
    "mkt": "US",
-   "price": 34.56,
+   "price": 34.52,
    "ccy": "USD"
   },
   {
    "ticker": "SNDK",
    "mkt": "US",
-   "price": 85.14,
+   "price": 83.77,
    "ccy": "USD"
   },
   {
    "ticker": "SPYM",
    "mkt": "US",
-   "price": 85.22,
+   "price": 85.07,
    "ccy": "USD"
   },
   {
    "ticker": "TSM",
    "mkt": "US",
-   "price": 340.22,
+   "price": 339.09,
    "ccy": "USD"
   },
   {
    "ticker": "XOVR",
    "mkt": "US",
-   "price": 20.62,
+   "price": 20.69,
    "ccy": "USD"
   },
   {
    "ticker": "TQQQ",
    "mkt": "US",
-   "price": 50.2,
+   "price": 50.05,
    "ccy": "USD"
   },
   {
    "ticker": "KO",
    "mkt": "US",
-   "price": 93.63,
+   "price": 93.24,
    "ccy": "USD"
   },
   {
    "ticker": "MU",
    "mkt": "US",
-   "price": 689.22,
+   "price": 680.03,
    "ccy": "USD"
   },
   {
    "ticker": "SKHY",
    "mkt": "US",
-   "price": 115.61,
+   "price": 115.24,
    "ccy": "USD"
   },
   {
@@ -6455,7 +6455,11 @@
   },
   {
    "date": "2026-12-31",
-   "rate": 1328.07
+   "rate": 1333.61
+  },
+  {
+   "date": "2027-01-01",
+   "rate": 1326.8
   }
  ],
  "failures": []
